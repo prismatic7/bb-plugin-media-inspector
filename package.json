@@ -1,6 +1,6 @@
 {
   "name": "bb-plugin-media-inspector",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "type": "module",
   "engines": {
     "bb": ">=0.50",
@@ -26,5 +26,17 @@
     "build": "tsc -p tsconfig.json",
     "bundle": "bb plugin build .",
     "test": "node --test test/media.test.ts"
+  },
+  "keywords": [
+    "bb-plugin",
+    "media",
+    "images",
+    "audio",
+    "ffprobe",
+    "exiftool",
+    "comfyui"
+  ],
+  "bbMarketplace": {
+    "category": "file-viewers-and-editors"
   }
 }
